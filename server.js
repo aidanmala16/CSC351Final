@@ -27,8 +27,8 @@ async function initializeDatabase() {
 
     pool = mysql.createPool({
         ...clientOpts,
-        user: "amala",
-        password: "25Chargers!",
+        user: "*****",
+        password: "*****",
         database: "CSC351Final"
     });
 
